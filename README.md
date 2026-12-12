@@ -2,7 +2,7 @@
 
 Store teams report problems in plain words ("espresso machine is leaking and the queue is building"). Today someone reads each message, decides what kind of problem it is, how urgent it is, who should handle it, finds the right instructions and sends them. This project does that first pass in under a millisecond, explains why, and leaves every decision that costs money or touches safety to a person.
 
-**Live demo:** _(Hugging Face Space link goes here)_ · all data is synthetic, for a fictional café chain.
+**Live demo:** https://storeops-incident-copilot.onrender.com · all data is synthetic, for a fictional café chain. It runs on a free instance that sleeps when idle, so the first visit can take about a minute to wake up.
 
 ## What it does
 
@@ -40,6 +40,8 @@ python -m storeops serve                  # dashboard on http://127.0.0.1:7860
 docker build -t storeops . && docker run -p 7860:7860 storeops
 ```
 
+Deployed on Render as a Docker web service (free plan, `PORT=7860`), built directly from this repo.
+
 Optional: set `ANTHROPIC_API_KEY` and Claude is asked for a category only when the rules are unsure (confidence under 0.6). Its answer is validated, it can never lower a safety flag, and without a key everything still works.
 
 ## Design choices worth discussing
@@ -65,5 +67,5 @@ storeops/   classifier, entities, knowledge (BM25), pipeline, workflow, metrics,
 data/       10 runbooks and the labelled evaluation set
 templates/, static/   the dashboard (no external dependencies)
 tests/      72 tests
-deploy/huggingface/   the two files a Hugging Face Docker Space needs
+deploy/huggingface/   optional: files for a Hugging Face Docker Space (needs a paid plan). The live demo runs on Render from the root Dockerfile
 ```
