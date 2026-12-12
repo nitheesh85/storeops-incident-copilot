@@ -1,0 +1,520 @@
+[
+ {
+  "id": "E001",
+  "text": "Espresso machine is leaking water from the bottom and the steam wand stopped working, queue is building",
+  "category": "equipment",
+  "priority": 2,
+  "safety": false
+ },
+ {
+  "id": "E002",
+  "text": "Grinder is making a loud grinding noise, shots are running slow",
+  "category": "equipment",
+  "priority": 3,
+  "safety": false
+ },
+ {
+  "id": "E003",
+  "text": "Ice machine stopped making ice this morning",
+  "category": "equipment",
+  "priority": 3,
+  "safety": false
+ },
+ {
+  "id": "E004",
+  "text": "Dishwasher will not start, error code E4 on the display",
+  "category": "equipment",
+  "priority": 3,
+  "safety": false
+ },
+ {
+  "id": "E005",
+  "text": "Blender jammed and there is a burning smell coming from the motor",
+  "category": "equipment",
+  "priority": 3,
+  "safety": false
+ },
+ {
+  "id": "E006",
+  "text": "Oven is not heating up, pastries are not getting warmed",
+  "category": "equipment",
+  "priority": 3,
+  "safety": false
+ },
+ {
+  "id": "E007",
+  "text": "Batch brewer is dripping and the coffee comes out weak, minor issue",
+  "category": "equipment",
+  "priority": 4,
+  "safety": false
+ },
+ {
+  "id": "E008",
+  "text": "Both espresso machines are down and we cannot make any drinks",
+  "category": "equipment",
+  "priority": 1,
+  "safety": false
+ },
+ {
+  "id": "E009",
+  "text": "Steam wand is a bit weak, not urgent",
+  "category": "equipment",
+  "priority": 4,
+  "safety": false
+ },
+ {
+  "id": "E010",
+  "text": "Milk frother stopped working, still serving with the other one",
+  "category": "equipment",
+  "priority": 4,
+  "safety": false
+ },
+ {
+  "id": "E011",
+  "text": "Water filter light is on for the espresso machine",
+  "category": "equipment",
+  "priority": 4,
+  "safety": false
+ },
+ {
+  "id": "E012",
+  "text": "Refrigerated display case is not cooling well, it reads 9 C",
+  "category": "food_safety",
+  "priority": 2,
+  "safety": true
+ },
+ {
+  "id": "E013",
+  "text": "Milk in the fridge smells sour and tastes off",
+  "category": "food_safety",
+  "priority": 2,
+  "safety": false
+ },
+ {
+  "id": "E014",
+  "text": "Found sandwiches in the display past their use by date",
+  "category": "food_safety",
+  "priority": 2,
+  "safety": false
+ },
+ {
+  "id": "E015",
+  "text": "Saw a mouse running near the dry storage area",
+  "category": "food_safety",
+  "priority": 2,
+  "safety": false
+ },
+ {
+  "id": "E016",
+  "text": "Walk-in fridge temperature reads 12 C and the dairy is warm",
+  "category": "food_safety",
+  "priority": 1,
+  "safety": true
+ },
+ {
+  "id": "E017",
+  "text": "Freezer is at -5 C and the frozen items are soft",
+  "category": "food_safety",
+  "priority": 1,
+  "safety": true
+ },
+ {
+  "id": "E018",
+  "text": "A customer told us she felt sick after eating a sandwich",
+  "category": "food_safety",
+  "priority": 2,
+  "safety": false
+ },
+ {
+  "id": "E019",
+  "text": "Found cockroaches behind the pastry display",
+  "category": "food_safety",
+  "priority": 2,
+  "safety": false
+ },
+ {
+  "id": "E020",
+  "text": "Chicken salad looks and smells spoiled",
+  "category": "food_safety",
+  "priority": 2,
+  "safety": false
+ },
+ {
+  "id": "E021",
+  "text": "Mold on the bread delivery",
+  "category": "food_safety",
+  "priority": 2,
+  "safety": false
+ },
+ {
+  "id": "E022",
+  "text": "Customer slipped on the wet floor and hurt their ankle",
+  "category": "safety",
+  "priority": 1,
+  "safety": true
+ },
+ {
+  "id": "E023",
+  "text": "There is a smell of gas near the oven",
+  "category": "safety",
+  "priority": 1,
+  "safety": true
+ },
+ {
+  "id": "E024",
+  "text": "Sparks coming from the wall socket behind the counter",
+  "category": "safety",
+  "priority": 1,
+  "safety": true
+ },
+ {
+  "id": "E025",
+  "text": "Team member burned their hand badly on the steam wand and is bleeding",
+  "category": "safety",
+  "priority": 1,
+  "safety": true
+ },
+ {
+  "id": "E026",
+  "text": "Small fire in the kitchen bin, we put it out",
+  "category": "safety",
+  "priority": 1,
+  "safety": true
+ },
+ {
+  "id": "E027",
+  "text": "Customer fainted at the counter and is not responding",
+  "category": "safety",
+  "priority": 1,
+  "safety": true
+ },
+ {
+  "id": "E028",
+  "text": "Someone threatened the cashier and we feel unsafe",
+  "category": "safety",
+  "priority": 1,
+  "safety": true
+ },
+ {
+  "id": "E029",
+  "text": "Carbon monoxide alarm is going off in the back room",
+  "category": "safety",
+  "priority": 1,
+  "safety": true
+ },
+ {
+  "id": "E030",
+  "text": "Toilet is clogged and water is on the restroom floor",
+  "category": "facilities",
+  "priority": 3,
+  "safety": false
+ },
+ {
+  "id": "E031",
+  "text": "Air conditioning is not working and the store is very hot",
+  "category": "facilities",
+  "priority": 3,
+  "safety": false
+ },
+ {
+  "id": "E032",
+  "text": "Light bulb flickering over the seating area, no rush",
+  "category": "facilities",
+  "priority": 4,
+  "safety": false
+ },
+ {
+  "id": "E033",
+  "text": "Front door lock is sticking and the door will not close",
+  "category": "facilities",
+  "priority": 3,
+  "safety": false
+ },
+ {
+  "id": "E034",
+  "text": "Water is leaking from the ceiling near the pickup counter",
+  "category": "facilities",
+  "priority": 3,
+  "safety": false
+ },
+ {
+  "id": "E035",
+  "text": "Sink drain is slow and clogged",
+  "category": "facilities",
+  "priority": 3,
+  "safety": false
+ },
+ {
+  "id": "E036",
+  "text": "Cracked floor tile near the entrance, cosmetic",
+  "category": "facilities",
+  "priority": 4,
+  "safety": false
+ },
+ {
+  "id": "E037",
+  "text": "Heating is not working and customers are complaining of the cold",
+  "category": "facilities",
+  "priority": 3,
+  "safety": false
+ },
+ {
+  "id": "E038",
+  "text": "Power is out in the whole store and we cannot trade",
+  "category": "facilities",
+  "priority": 1,
+  "safety": false
+ },
+ {
+  "id": "E039",
+  "text": "Patio table wobbles, small thing",
+  "category": "facilities",
+  "priority": 4,
+  "safety": false
+ },
+ {
+  "id": "E040",
+  "text": "Card reader declines every card at register 2",
+  "category": "it_pos",
+  "priority": 2,
+  "safety": false
+ },
+ {
+  "id": "E041",
+  "text": "POS terminal frozen on the payment screen",
+  "category": "it_pos",
+  "priority": 2,
+  "safety": false
+ },
+ {
+  "id": "E042",
+  "text": "Mobile order tablet is offline, orders are not arriving",
+  "category": "it_pos",
+  "priority": 2,
+  "safety": false
+ },
+ {
+  "id": "E043",
+  "text": "Receipt printer is jammed and not printing",
+  "category": "it_pos",
+  "priority": 3,
+  "safety": false
+ },
+ {
+  "id": "E044",
+  "text": "Wifi keeps dropping and registers show offline",
+  "category": "it_pos",
+  "priority": 2,
+  "safety": false
+ },
+ {
+  "id": "E045",
+  "text": "Cannot log in to the back office computer",
+  "category": "it_pos",
+  "priority": 3,
+  "safety": false
+ },
+ {
+  "id": "E046",
+  "text": "All registers are down, cash only, we cannot take card payments at all",
+  "category": "it_pos",
+  "priority": 1,
+  "safety": false
+ },
+ {
+  "id": "E047",
+  "text": "Menu board screen is blank",
+  "category": "it_pos",
+  "priority": 3,
+  "safety": false
+ },
+ {
+  "id": "E048",
+  "text": "Kiosk touch screen is not responding, minor",
+  "category": "it_pos",
+  "priority": 4,
+  "safety": false
+ },
+ {
+  "id": "E049",
+  "text": "We ran out of oat milk and cups, the delivery did not arrive",
+  "category": "supply",
+  "priority": 2,
+  "safety": false
+ },
+ {
+  "id": "E050",
+  "text": "Low on coffee beans, only two bags left for tomorrow",
+  "category": "supply",
+  "priority": 3,
+  "safety": false
+ },
+ {
+  "id": "E051",
+  "text": "Delivery had missing boxes, no syrup at all",
+  "category": "supply",
+  "priority": 3,
+  "safety": false
+ },
+ {
+  "id": "E052",
+  "text": "Wrong items delivered today, got napkins instead of lids",
+  "category": "supply",
+  "priority": 3,
+  "safety": false
+ },
+ {
+  "id": "E053",
+  "text": "Short on sleeves and straws, whenever you can",
+  "category": "supply",
+  "priority": 4,
+  "safety": false
+ },
+ {
+  "id": "E054",
+  "text": "Damaged pastry boxes arrived with today's delivery",
+  "category": "supply",
+  "priority": 3,
+  "safety": false
+ },
+ {
+  "id": "E055",
+  "text": "Out of milk entirely and the supplier is late",
+  "category": "supply",
+  "priority": 2,
+  "safety": false
+ },
+ {
+  "id": "E056",
+  "text": "Stock count says we are short on lids for the weekend",
+  "category": "supply",
+  "priority": 3,
+  "safety": false
+ },
+ {
+  "id": "E057",
+  "text": "Barista called in sick and I am alone on the morning shift",
+  "category": "staffing",
+  "priority": 2,
+  "safety": false
+ },
+ {
+  "id": "E058",
+  "text": "Two team members are no-shows, we are short staffed for the lunch rush",
+  "category": "staffing",
+  "priority": 2,
+  "safety": false
+ },
+ {
+  "id": "E059",
+  "text": "Need cover for tomorrow evening shift",
+  "category": "staffing",
+  "priority": 3,
+  "safety": false
+ },
+ {
+  "id": "E060",
+  "text": "Shift lead is out and nobody here can close the store",
+  "category": "staffing",
+  "priority": 2,
+  "safety": false
+ },
+ {
+  "id": "E061",
+  "text": "We have no one to open the store tomorrow",
+  "category": "staffing",
+  "priority": 2,
+  "safety": false
+ },
+ {
+  "id": "E062",
+  "text": "Schedule gap on Saturday afternoon, need one more person",
+  "category": "staffing",
+  "priority": 3,
+  "safety": false
+ },
+ {
+  "id": "E063",
+  "text": "hello, are you there",
+  "category": "unknown",
+  "priority": 3,
+  "safety": false
+ },
+ {
+  "id": "E064",
+  "text": "Please send the Q3 budget report",
+  "category": "unknown",
+  "priority": 3,
+  "safety": false
+ },
+ {
+  "id": "E065",
+  "text": "thanks",
+  "category": "unknown",
+  "priority": 3,
+  "safety": false
+ },
+ {
+  "id": "E066",
+  "text": "Can you tell me when the next team meeting is",
+  "category": "unknown",
+  "priority": 3,
+  "safety": false
+ },
+ {
+  "id": "E067",
+  "text": "The coffee machine is gushing water everywhere and I'm worried about the floor being slippery",
+  "category": "equipment",
+  "priority": 2,
+  "safety": false
+ },
+ {
+  "id": "E068",
+  "text": "Fridge door seal is torn and the temperature is creeping up, 10 C now",
+  "category": "food_safety",
+  "priority": 1,
+  "safety": true
+ },
+ {
+  "id": "E069",
+  "text": "The card machine is fine but the receipt printer is out of paper",
+  "category": "it_pos",
+  "priority": 4,
+  "safety": false
+ },
+ {
+  "id": "E070",
+  "text": "Mouse trap found with a dead mouse in the back",
+  "category": "food_safety",
+  "priority": 2,
+  "safety": false
+ },
+ {
+  "id": "E071",
+  "text": "No power to the espresso machine, circuit breaker keeps tripping",
+  "category": "equipment",
+  "priority": 2,
+  "safety": false
+ },
+ {
+  "id": "E072",
+  "text": "Sandwich delivery was late and missing items",
+  "category": "supply",
+  "priority": 3,
+  "safety": false
+ },
+ {
+  "id": "E073",
+  "text": "Toilet leaking and water spreading toward the seating area",
+  "category": "facilities",
+  "priority": 3,
+  "safety": false
+ },
+ {
+  "id": "E074",
+  "text": "A guest tripped on the step and cut their knee, bleeding a little",
+  "category": "safety",
+  "priority": 1,
+  "safety": true
+ }
+]
